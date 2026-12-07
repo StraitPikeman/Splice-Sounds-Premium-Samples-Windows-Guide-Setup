@@ -1,0 +1,21 @@
+{
+  "repo": "splice-sounds-premium-samples-windows-guide-setup",
+  "product": "Splice Sounds Premium Samples Windows Guide",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-139",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "splice-sounds-premium-samples",
+    "splice-sounds-premium-samples-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Splice Sounds Premium Samples Windows Guide Setup"
+}
